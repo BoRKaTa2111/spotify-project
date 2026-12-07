@@ -19,13 +19,4 @@ public class DBConnection {
             throw new DBException("Handle DB connection problem", e);
         }
     }
-
-    public static void main(String... args) {
-       try {
-           connect();
-           System.out.println("correct");
-       } catch (Exception e) {
-           System.out.println("incorrect" + e);
-       }
-    }
 }
